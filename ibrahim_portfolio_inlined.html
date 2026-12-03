@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ibrahim A V, Diploma Mechanical Engineering student focused on production and operations.">
+  <title>Ibrahim A V | Mechanical Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--ink:#172a2b;--muted:#687878;--teal:#3f8580;--mint:#dcebe6;--paper:#f7f8f5;--line:#dce3df;--white:#fff;--dark:#102526}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 48px));margin:auto}.site-header{height:78px;position:sticky;top:0;z-index:20;background:rgba(247,248,245,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,227,223,.8)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 25px Manrope,sans-serif;letter-spacing:-1.5px}.brand span{color:var(--teal)}.nav-links{display:flex;align-items:center;gap:34px;font-size:13px;font-weight:600;color:#536463}.nav-links a:hover{color:var(--teal)}.nav-links .nav-contact{background:var(--ink);color:white;padding:10px 18px;border-radius:3px}.menu-toggle{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
+.hero{background:var(--mint);min-height:660px;position:relative;overflow:hidden;padding:90px 0 26px}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px;min-height:490px}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2px;font-weight:700;color:var(--teal)}.eyebrow{display:flex;align-items:center;gap:10px}.pulse,.caption-dot{width:7px;height:7px;background:#4a9b78;border-radius:50%;display:inline-block}.hero h1,h2{font-family:Manrope,sans-serif;letter-spacing:-2.6px;line-height:1.12;font-weight:700}.hero h1{font-size:clamp(42px,5.6vw,70px);max-width:650px;margin:24px 0}.hero h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--teal)}.hero-intro{font-size:16px;line-height:1.8;color:#4d6260;max-width:550px}.hero-actions{display:flex;gap:13px;margin:32px 0 48px}.button{display:inline-flex;align-items:center;gap:22px;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:.2px;transition:.2s}.button span{font-size:17px}.button-primary{background:var(--ink);color:white}.button-primary:hover{background:var(--teal);transform:translateY(-2px)}.button-ghost{border:1px solid #a8bcb4}.button-ghost:hover{background:#fff}.hero-meta{display:flex;gap:40px}.hero-meta div{display:flex;flex-direction:column}.hero-meta strong{font:700 16px Manrope}.hero-meta span{font-size:10px;color:#647774;margin-top:4px}.hero-visual{height:430px;position:relative;display:flex;align-items:center;justify-content:center}.portrait-frame{position:relative;width:290px;height:355px;background:#c4d9d1;padding:12px;z-index:2;box-shadow:22px 22px 0 rgba(53,112,103,.12);transform:rotate(2deg)}.portrait-placeholder{height:100%;background:linear-gradient(145deg,#e9efeb,#b6cbc2);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#55766c}.portrait-placeholder span{font:800 76px Manrope;letter-spacing:-8px}.portrait-placeholder small{font-size:9px;letter-spacing:2px;margin-top:5px}.portrait-caption{position:absolute;bottom:-18px;left:0;background:white;padding:11px 16px;font-size:10px;font-weight:700;display:flex;gap:9px;align-items:center;box-shadow:0 8px 25px #345b4c1a}.floating-note{position:absolute;right:-2px;bottom:45px;background:white;padding:15px 18px;display:flex;gap:12px;align-items:center;z-index:3;box-shadow:0 12px 35px #274f421c}.note-icon{font-size:25px;color:var(--teal)}.floating-note div{display:flex;flex-direction:column}.floating-note strong{font-size:11px}.floating-note small{font-size:9px;color:var(--muted)}.hero-orbit{position:absolute;border:1px solid #a8c6ba;border-radius:50%;width:420px;height:420px}.orbit-one{right:-25px;top:0}.orbit-two{right:15px;top:40px;width:340px;height:340px}.hero-bottom{display:flex;justify-content:space-between;font-size:9px;letter-spacing:1.6px;color:#718681;margin-top:42px}
+.section{padding:112px 0}.two-column{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px}.section h2{font-size:clamp(34px,4vw,48px);margin:17px 0}.about-content{padding-top:27px}.large-copy{font:500 21px/1.55 Manrope;color:#304847;margin:0 0 20px}.about-content>p:not(.large-copy){font-size:14px;color:var(--muted);max-width:640px}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}.info-grid div{display:flex;flex-direction:column;gap:5px}.info-grid span,.task span{font-size:9px;letter-spacing:1.5px;font-weight:700;color:var(--teal)}.info-grid strong{font-size:12px;font-weight:600;overflow-wrap:anywhere}.info-grid a:hover{color:var(--teal)}
+.education-section{background:#eef2ee}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}.section-heading h2{margin-bottom:0}.section-aside{font-size:12px;color:var(--muted);max-width:280px;margin:0 0 7px}.timeline{border-top:1px solid #d4ded8}.timeline-item{display:grid;grid-template-columns:230px 1fr;padding:29px 0;border-bottom:1px solid #d4ded8;gap:30px}.timeline-date{font-size:12px;font-weight:700;color:#668078;padding-top:4px}.status{font-size:8px;letter-spacing:1px;background:#d5e7dd;color:#34735f;padding:5px 8px;margin-left:8px}.timeline-body h3{font:700 18px Manrope;margin:0 0 5px}.timeline-body p{font-size:13px;color:var(--muted);margin:0}.timeline-body ul{display:flex;gap:24px;padding-left:17px;margin:12px 0 0;font-size:11px;color:#63736e}
+.skills-section{background:var(--paper)}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:45px}.skill-card{background:#fff;padding:25px 22px 28px;min-height:205px;border:1px solid #edf0ec;transition:.2s}.skill-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #203d3310}.skill-number{font-size:9px;color:#91a39c;letter-spacing:1px}.skill-symbol{font-size:27px;color:var(--teal);margin:22px 0 10px}.skill-card h3{font:700 16px Manrope;margin:0 0 7px}.skill-card p{font-size:11px;color:var(--muted);margin:0}.soft-skills{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.soft-skills span{font-size:9px;letter-spacing:1px;border:1px solid #d8e1dc;padding:9px 12px;color:#62736d}
+.experience-section{background:#e8efeb}.experience-layout{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.experience-lead{color:var(--muted);font-size:14px;max-width:300px;margin-top:22px}.experience-card{background:white;padding:34px 36px;box-shadow:0 18px 45px #23463a0c}.experience-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.company-mark{width:43px;height:43px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font:800 13px Manrope}.duration{font-size:9px;letter-spacing:1.5px;color:var(--teal);font-weight:700}.experience-card h3{font:700 23px Manrope;margin:0}.company{font-size:14px;font-weight:600;margin:5px 0 0}.company-type{font-size:11px;color:var(--muted);margin:2px 0 27px}.task{border-top:1px solid var(--line);padding-top:18px}.task p{font-size:13px;margin:8px 0 0}
+.languages-section{padding:85px 0}.language-row{display:flex;align-items:center;justify-content:space-between;gap:40px}.language-row h2{font-size:35px;max-width:420px}.language-list{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}.language-list span{padding:13px 17px;background:#eaf0ec;font-size:12px;font-weight:600}.language-list small{display:block;color:var(--muted);font-size:9px;font-weight:400}
+.contact-section{background:var(--dark);color:white;padding:100px 0 75px}.contact-inner{text-align:center}.contact-section .section-kicker{color:#9bc8b8}.contact-section h2{font-size:clamp(40px,5vw,60px);margin:18px 0}.contact-section h2 em{color:#91c3b1}.contact-section p:not(.section-kicker){font-size:13px;color:#b5c7c1;max-width:490px;margin:0 auto 28px}.button-light{background:#e1eee8;color:var(--dark)}.button-light:hover{background:white;transform:translateY(-2px)}.contact-details{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:55px;padding-top:24px;border-top:1px solid #ffffff20;color:#b4c8c0;font-size:11px}.contact-details a:hover{color:white}
+.footer{background:#0b1c1d;color:#92a9a1;padding:23px 0}.footer .container{display:flex;align-items:center;justify-content:space-between}.footer .brand{color:white;font-size:19px}.footer span,.footer a:last-child{font-size:9px;letter-spacing:1px}
+@media(max-width:800px){.hero{padding-top:65px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{max-width:650px}.hero-visual{height:380px}.portrait-frame{width:250px;height:310px}.hero-orbit{right:calc(50% - 210px)}.orbit-two{right:calc(50% - 170px)}.floating-note{right:calc(50% - 190px)}.two-column{grid-template-columns:1fr;gap:20px}.about-content{padding-top:0}.skills-grid{grid-template-columns:repeat(2,1fr)}.experience-layout{grid-template-columns:1fr;gap:35px}.language-row{align-items:flex-start;flex-direction:column}.language-list{justify-content:flex-start}.section{padding:82px 0}}
+@media(max-width:600px){.container{width:min(100% - 36px,1120px)}.site-header{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:20px 24px 25px;flex-direction:column;align-items:stretch;gap:17px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links .nav-contact{text-align:center}.hero{padding-top:48px}.hero h1{font-size:43px;letter-spacing:-2px}.hero-intro{font-size:14px}.hero-actions{margin:25px 0 35px;flex-wrap:wrap}.hero-meta{gap:20px;justify-content:space-between}.hero-meta strong{font-size:13px}.hero-meta span{font-size:9px}.hero-visual{height:340px}.portrait-frame{width:220px;height:275px}.floating-note{right:0;bottom:30px;padding:11px}.hero-bottom{font-size:8px;margin-top:30px}.section h2{letter-spacing:-1.7px}.section-heading{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:30px}.info-grid{grid-template-columns:1fr;gap:16px}.timeline-item{grid-template-columns:1fr;gap:9px;padding:23px 0}.timeline-body ul{flex-direction:column;gap:4px}.skills-grid{gap:9px}.skill-card{padding:18px 15px;min-height:190px}.soft-skills{gap:7px}.experience-card{padding:25px 22px}.language-row h2{font-size:31px}.contact-section{padding:75px 0 55px}.contact-details{gap:15px;flex-direction:column}.footer .container{gap:12px;flex-wrap:wrap}.footer span{order:3;width:100%}}
+
+/* Photo-free profile card */
+.profile-card{position:relative;z-index:2;width:min(310px,90%);min-height:300px;background:linear-gradient(145deg,#f8fbf8,#c6dbd1);border:1px solid #b5cec2;box-shadow:22px 22px 0 rgba(53,112,103,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(2deg);padding:35px 22px;text-align:center}
+.profile-monogram{font:800 92px/1 Manrope,sans-serif;letter-spacing:-10px;color:#47796d}
+.profile-rule{width:48px;height:2px;background:#6b9c8d;margin:24px 0 17px}
+.profile-card>strong{font:800 17px Manrope;letter-spacing:2px}
+.profile-card>small{font-size:9px;letter-spacing:1.7px;color:#607a70;margin-top:7px}
+.profile-availability{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;padding:11px 16px;font-size:10px;font-weight:700;display:flex;gap:9px;align-items:center;box-shadow:0 8px 25px #345b4c1a}
+@media(max-width:600px){.profile-card{width:230px;min-height:255px}.profile-monogram{font-size:76px}}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Ibrahim<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> MECHANICAL ENGINEERING · PRODUCTION & OPERATIONS</p>
+          <h1>Building a career in <em>engineering</em> and operations.</h1>
+          <p class="hero-intro">I'm <strong>Ibrahim A V</strong>, a Diploma Mechanical Engineering student with a background in drafting and practical experience in estimation and quotation preparation.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Get in touch <span>↗</span></a>
+            <a class="button button-ghost" href="#about">Explore profile</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>2025–2027</strong><span>Diploma programme</span></div>
+            <div><strong>6 months</strong><span>Estimation experience</span></div>
+            <div><strong>3 tools</strong><span>Technical skills</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <span class="profile-monogram">IB</span>
+            <span class="profile-rule"></span>
+            <strong>IBRAHIM A V</strong>
+            <small>MECHANICAL ENGINEERING</small>
+            <div class="profile-availability"><span class="caption-dot"></span> Available for opportunities</div>
+          </div>
+          <div class="floating-note"><span class="note-icon">✳</span><div><strong>Detail-oriented</strong><small>Focused on practical solutions</small></div></div>
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>BASED IN MALAPPURAM, KERALA</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="section-kicker">01 / ABOUT ME</p>
+          <h2>Curious by nature.<br><em>Practical by approach.</em></h2>
+        </div>
+        <div class="about-content">
+          <p class="large-copy">Motivated Diploma Mechanical Engineering student seeking an opportunity in production and operations support within an engineering or manufacturing environment.</p>
+          <p>My learning journey includes mechanical engineering, drafting and detailing. I have used MS Excel to prepare quotations in an aluminium fabrication environment, and I am keen to develop further in production, operations and engineering support.</p>
+          <div class="info-grid">
+            <div><span>LOCATION</span><strong>Malappuram, Kerala, India</strong></div>
+            <div><span>EMAIL</span><strong><a href="mailto:ibrahimavcknagar78@gmail.com">ibrahimavcknagar78@gmail.com</a></strong></div>
+            <div><span>PHONE</span><strong><a href="tel:+919605469205">+91 9605469205</a></strong></div>
+            <div><span>LINKEDIN</span><strong><a href="https://www.linkedin.com/in/ibrahimav" target="_blank" rel="noopener">ibrahimav ↗</a></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">02 / EDUCATION</p><h2>My learning <em>journey.</em></h2></div>
+          <p class="section-aside">A foundation in drafting, followed by continued technical study in mechanical engineering.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item current">
+            <div class="timeline-date">2025 — 2027 <span class="status">IN PROGRESS</span></div>
+            <div class="timeline-body"><h3>Diploma in Mechanical Engineering</h3><p>Seethi Sahib Memorial Polytechnic College · Tirur, Kerala</p><ul><li>Lateral entry</li><li>Currently pursuing 5th semester</li></ul></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2022 — 2024</div>
+            <div class="timeline-body"><h3>ITI in Draftsman (NCVT)</h3><p>Government ITI Beypore</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2022</div>
+            <div class="timeline-body"><h3>Plus Two (+2)</h3><p>Government Higher Secondary School, Tirurangadi</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2020</div>
+            <div class="timeline-body"><h3>SSLC</h3><p>Government Higher Secondary School, Tirurangadi</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="section-kicker">03 / CAPABILITIES</p>
+        <div class="section-heading"><h2>Skills I bring <em>to the table.</em></h2><p class="section-aside">Technical tools and working strengths developed through study and experience.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-symbol">⌘</div><h3>AutoCAD</h3><p>Computer-aided drafting and drawing.</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-symbol">▦</div><h3>MS Excel</h3><p>Spreadsheet work and quotation preparation.</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-symbol">✎</div><h3>Drawing</h3><p>Drafting knowledge and technical drawing.</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><div class="skill-symbol">◎</div><h3>Teamwork</h3><p>Communication, collaboration and time management.</p></article>
+        </div>
+        <div class="soft-skills"><span>COMMUNICATION</span><span>TEAMWORK</span><span>TIME MANAGEMENT</span><span>CRITICAL THINKING</span></div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="container experience-layout">
+        <div><p class="section-kicker">04 / EXPERIENCE</p><h2>Learning through <em>real work.</em></h2><p class="experience-lead">A first step into the engineering and fabrication workplace.</p></div>
+        <article class="experience-card">
+          <div class="experience-top"><span class="company-mark">HA</span><span class="duration">6 MONTHS</span></div>
+          <h3>Estimation Engineer</h3>
+          <p class="company">Hosten Aluminium Systems</p>
+          <p class="company-type">Aluminium Fabrication Company</p>
+          <div class="task"><span>KEY RESPONSIBILITY</span><p>Prepared quotations using MS Excel.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section languages-section">
+      <div class="container language-row">
+        <div><p class="section-kicker">05 / LANGUAGES</p><h2>Communication across <em>languages.</em></h2></div>
+        <div class="language-list"><span>English</span><span>Malayalam</span><span>Hindi <small>(Read & Write)</small></span><span>Arabic <small>(Read & Write)</small></span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-kicker">06 / CONTACT</p>
+        <h2>Let's build something <em>good.</em></h2>
+        <p>Interested in connecting about production, operations or engineering opportunities? Feel free to reach out.</p>
+        <a class="button button-light" href="mailto:ibrahimavcknagar78@gmail.com">Email Ibrahim <span>↗</span></a>
+        <div class="contact-details"><a href="tel:+919605469205">+91 9605469205</a><a href="https://www.linkedin.com/in/ibrahimav" target="_blank" rel="noopener">LinkedIn ↗</a><span>Malappuram, Kerala, India</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><a class="brand" href="#home">Ibrahim<span>.</span></a><span>© <span id="year"></span> Ibrahim A V. All rights reserved.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+  menuToggle.textContent = isOpen ? '×' : '☰';
+});
+
+navLinks.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Open navigation');
+    menuToggle.textContent = '☰';
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+  </script>
+</body>
+</html>
